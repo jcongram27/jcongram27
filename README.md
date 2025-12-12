@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I’m James
+Strategic operator with 15+ years of cross-functional execution experience. 
+I design operating systems, dashboards, and high-speed decision processes.
 
-<!--
-**jcongram27/jcongram27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Skills
+- Python (foundational)
+- Data analytics & dashboarding
+- Operating system design
+- Cross-functional leadership
+- Talent Development
+- Mentoring & Coaching - Building High Performing Teams
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Connect
+LinkedIn: https://linkedin.com/in/james-congram
